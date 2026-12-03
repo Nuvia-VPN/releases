@@ -6,17 +6,17 @@
 
 Официальное приложение Nuvia для Android.
 
-<a href="https://github.com/Nuvia-VPN/releases/releases/latest/download/Nuvia.apk"><img src="https://raw.githubusercontent.com/Nuvia-VPN/.github/d8ab045f179b13c3ce354e1088548b7480d017fa/assets/install-android.svg" width="460" alt="Скачать Nuvia для Android"></a>
+<a href="https://github.com/Nuvia-VPN/releases/releases/latest/download/Nuvia.apk"><img src="https://raw.githubusercontent.com/Nuvia-VPN/.github/6040823e18709599f2e50600984698b5e71541e6/assets/install-android.svg" width="460" alt="Скачать Nuvia для Android"></a>
 
-[Что нового](docs/changes/1.4.8-ru.md) · [Официальный сайт](https://nuviapro.org/) · [English](https://nuviapro.org/en/)
+[Что нового](docs/changes/1.4.9-ru.md) · [Официальный сайт](https://nuviapro.org/) · [English](https://nuviapro.org/en/)
 
 </div>
 
 ## Скачать
 
-**Текущая версия — 1.4.8.** Для Android 7.0 и новее, 64-разрядных устройств.
+**Текущая версия — 1.4.9.** Для Android 7.0 и новее, 64-разрядных устройств.
 
-[Скачать APK](https://github.com/Nuvia-VPN/releases/releases/latest/download/Nuvia.apk) · [Описание обновления](https://github.com/Nuvia-VPN/releases/releases/tag/v1.4.8)
+[Скачать APK](https://github.com/Nuvia-VPN/releases/releases/latest/download/Nuvia.apk) · [Описание обновления](https://github.com/Nuvia-VPN/releases/releases/tag/v1.4.9)
 
 Для обновления установите APK поверх прежней версии приложения — аккаунт и настройки сохранятся. Кнопка «Обновления» в этой сборке открывает Google Play. Для обновления через GitHub скачайте APK со страницы релиза.
 
@@ -34,9 +34,9 @@
 
 ## Что нового
 
-На экране локаций убрали дополнительную кнопку справки. Проверка доступности локаций по-прежнему запускается кнопкой «Пинг». Число рядом с локацией теперь округляется до целого.
+Обновили приветственный экран. При первом запуске можно сразу узнать о бесплатном трафике, подписке и поддержке в чате.
 
-[Все изменения в 1.4.8](docs/changes/1.4.8-ru.md).
+[Все изменения в 1.4.9](docs/changes/1.4.9-ru.md).
 
 ## Поддержка
 
