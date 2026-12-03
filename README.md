@@ -6,17 +6,17 @@
 
 Официальное приложение Nuvia для Android.
 
-<a href="https://github.com/Nuvia-VPN/releases/releases/latest/download/Nuvia.apk"><img src="https://raw.githubusercontent.com/Nuvia-VPN/.github/1fcefdd3716df65bb83b4d59002f53cf8a4b7a45/assets/install-android.svg" width="460" alt="Скачать Nuvia для Android"></a>
+<a href="https://github.com/Nuvia-VPN/releases/releases/latest/download/Nuvia.apk"><img src="https://raw.githubusercontent.com/Nuvia-VPN/.github/d8ab045f179b13c3ce354e1088548b7480d017fa/assets/install-android.svg" width="460" alt="Скачать Nuvia для Android"></a>
 
-[Что нового](docs/changes/1.4.7-ru.md) · [Официальный сайт](https://nuviapro.org/) · [English](https://nuviapro.org/en/)
+[Что нового](docs/changes/1.4.8-ru.md) · [Официальный сайт](https://nuviapro.org/) · [English](https://nuviapro.org/en/)
 
 </div>
 
 ## Скачать
 
-**Текущая версия — 1.4.7.** Для Android 7.0 и новее, 64-разрядных устройств.
+**Текущая версия — 1.4.8.** Для Android 7.0 и новее, 64-разрядных устройств.
 
-[Скачать APK](https://github.com/Nuvia-VPN/releases/releases/latest/download/Nuvia.apk) · [Описание обновления](https://github.com/Nuvia-VPN/releases/releases/tag/v1.4.7)
+[Скачать APK](https://github.com/Nuvia-VPN/releases/releases/latest/download/Nuvia.apk) · [Описание обновления](https://github.com/Nuvia-VPN/releases/releases/tag/v1.4.8)
 
 Для обновления установите APK поверх прежней версии приложения — аккаунт и настройки сохранятся. Кнопка «Обновления» в этой сборке открывает Google Play. Для обновления через GitHub скачайте APK со страницы релиза.
 
@@ -34,9 +34,9 @@
 
 ## Что нового
 
-В списке локаций появился индекс задержки. В справке виден исходный замер в миллисекундах. В разделе «Подписка» приложение автоматически повторяет загрузку тарифов после временного сбоя.
+На экране локаций убрали дополнительную кнопку справки. Проверка доступности локаций по-прежнему запускается кнопкой «Пинг». Число рядом с локацией теперь округляется до целого.
 
-[Все изменения в 1.4.7](docs/changes/1.4.7-ru.md).
+[Все изменения в 1.4.8](docs/changes/1.4.8-ru.md).
 
 ## Поддержка
 
