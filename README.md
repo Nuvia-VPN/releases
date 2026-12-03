@@ -6,17 +6,17 @@
 
 Официальное приложение Nuvia для Android.
 
-<a href="https://github.com/Nuvia-VPN/releases/releases/latest/download/Nuvia.apk"><img src="https://raw.githubusercontent.com/Nuvia-VPN/.github/21847336c92055eae1e75a81793652d95fc7aadd/assets/install-android.svg" width="460" alt="Скачать Nuvia для Android"></a>
+<a href="https://github.com/Nuvia-VPN/releases/releases/latest/download/Nuvia.apk"><img src="https://raw.githubusercontent.com/Nuvia-VPN/.github/1fcefdd3716df65bb83b4d59002f53cf8a4b7a45/assets/install-android.svg" width="460" alt="Скачать Nuvia для Android"></a>
 
-[Что нового](docs/changes/1.4.6-ru.md) · [Официальный сайт](https://nuviapro.org/) · [English](https://nuviapro.org/en/)
+[Что нового](docs/changes/1.4.7-ru.md) · [Официальный сайт](https://nuviapro.org/) · [English](https://nuviapro.org/en/)
 
 </div>
 
 ## Скачать
 
-**Текущая версия — 1.4.6.** Для Android 7.0 и новее, 64-разрядных устройств.
+**Текущая версия — 1.4.7.** Для Android 7.0 и новее, 64-разрядных устройств.
 
-[Скачать APK](https://github.com/Nuvia-VPN/releases/releases/latest/download/Nuvia.apk) · [Описание обновления](https://github.com/Nuvia-VPN/releases/releases/tag/v1.4.6)
+[Скачать APK](https://github.com/Nuvia-VPN/releases/releases/latest/download/Nuvia.apk) · [Описание обновления](https://github.com/Nuvia-VPN/releases/releases/tag/v1.4.7)
 
 Для обновления установите APK поверх прежней версии приложения — аккаунт и настройки сохранятся. Кнопка «Обновления» в этой сборке открывает Google Play. Для обновления через GitHub скачайте APK со страницы релиза.
 
@@ -34,9 +34,9 @@
 
 ## Что нового
 
-Теперь видно, когда истекло время проверки локации или возникла ошибка сертификата. Ручной «Пинг» сохраняет активное VPN-соединение.
+В списке локаций появился индекс задержки. В справке виден исходный замер в миллисекундах. В разделе «Подписка» приложение автоматически повторяет загрузку тарифов после временного сбоя.
 
-[Все изменения в 1.4.6](docs/changes/1.4.6-ru.md).
+[Все изменения в 1.4.7](docs/changes/1.4.7-ru.md).
 
 ## Поддержка
 
