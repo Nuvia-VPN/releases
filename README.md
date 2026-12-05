@@ -8,15 +8,15 @@
 
 <a href="https://github.com/Nuvia-VPN/releases/releases/latest/download/Nuvia.apk"><img src="https://raw.githubusercontent.com/Nuvia-VPN/.github/2c52268840b6596465318635f797867d2a91822a/assets/install-android.svg" width="460" alt="Скачать Nuvia для Android"></a>
 
-[Что нового](docs/changes/1.4.11-ru.md) · [Официальный сайт](https://nuviapro.org/) · [English](https://nuviapro.org/en/)
+[Что нового](docs/changes/1.4.12-ru.md) · [Официальный сайт](https://nuviapro.org/) · [English](https://nuviapro.org/en/)
 
 </div>
 
 ## Скачать
 
-**Текущая версия — 1.4.11.** Для Android 7.0 и новее, 64-разрядных устройств.
+**Текущая версия — 1.4.12.** Для Android 7.0 и новее, 64-разрядных устройств.
 
-[Скачать APK](https://github.com/Nuvia-VPN/releases/releases/latest/download/Nuvia.apk) · [Описание обновления](https://github.com/Nuvia-VPN/releases/releases/tag/v1.4.11)
+[Скачать APK](https://github.com/Nuvia-VPN/releases/releases/latest/download/Nuvia.apk) · [Описание обновления](https://github.com/Nuvia-VPN/releases/releases/tag/v1.4.12)
 
 Для обновления установите APK поверх прежней версии приложения — аккаунт и настройки сохранятся. Кнопка «Обновления» в этой сборке открывает Google Play. Для обновления через GitHub скачайте APK со страницы релиза.
 
@@ -34,9 +34,9 @@
 
 ## Что нового
 
-При обращении в поддержку к логам можно приложить модель устройства, версии Android и Nuvia, выбранную локацию и настройки маршрутизации. Это поможет разобраться, почему приложение попало в обход VPN. Архив отправится только после нажатия «Отправить».
+Маршрут каждого соединения определяют правила выбранной VPN-локации. При смене локации приложение применяет её правила. Раздел «Маршрутизация» скрыт. Ранее заданные исключения для отдельных приложений больше не действуют.
 
-[Все изменения в 1.4.11](docs/changes/1.4.11-ru.md).
+[Все изменения в 1.4.12](docs/changes/1.4.12-ru.md).
 
 ## Поддержка
 
