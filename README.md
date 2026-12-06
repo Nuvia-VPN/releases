@@ -7,10 +7,10 @@
 Официальные приложения Nuvia для Android и Windows.
 
 <a href="https://github.com/Nuvia-VPN/releases/releases/latest/download/Nuvia.apk"><img src="https://raw.githubusercontent.com/Nuvia-VPN/.github/2c52268840b6596465318635f797867d2a91822a/assets/install-android.svg" width="320" alt="Скачать Nuvia для Android"></a>
-<a href="https://github.com/Nuvia-VPN/releases/releases/download/windows-1.0.12/Nuvia-Windows-1.0.12-x64.msi"><img src="https://raw.githubusercontent.com/Nuvia-VPN/.github/1675f4ad8c2b2680d3cf68a137f44e931610e1e3/assets/install-windows.svg" width="320" alt="Скачать Nuvia для Windows x64"></a>
+<a href="https://github.com/Nuvia-VPN/releases/releases/download/windows-1.0.13/Nuvia-Windows-1.0.13-x64.msi"><img src="https://raw.githubusercontent.com/Nuvia-VPN/.github/1675f4ad8c2b2680d3cf68a137f44e931610e1e3/assets/install-windows.svg" width="320" alt="Скачать Nuvia для Windows x64"></a>
 
-<a href="https://github.com/Nuvia-VPN/releases/releases/download/windows-1.0.12/Nuvia-Windows-1.0.12-x64.msi"><strong>Скачать для Windows x64</strong></a> · <a href="https://github.com/Nuvia-VPN/releases/releases/download/windows-1.0.12/Nuvia-Windows-1.0.12-arm64.msi"><strong>Скачать для Windows ARM64</strong></a>
-<br>Windows 11 · x64 для Intel и AMD, ARM64 для Snapdragon и других процессоров ARM64. <a href="https://github.com/Nuvia-VPN/releases/releases/download/windows-1.0.12/SHA256SUMS">SHA-256 установщиков</a>.
+<a href="https://github.com/Nuvia-VPN/releases/releases/download/windows-1.0.13/Nuvia-Windows-1.0.13-x64.msi"><strong>Скачать для Windows x64</strong></a> · <a href="https://github.com/Nuvia-VPN/releases/releases/download/windows-1.0.13/Nuvia-Windows-1.0.13-arm64.msi"><strong>Скачать для Windows ARM64</strong></a>
+<br>Windows 11 · x64 для Intel и AMD, ARM64 для Snapdragon и других процессоров ARM64. <a href="https://github.com/Nuvia-VPN/releases/releases/download/windows-1.0.13/SHA256SUMS">SHA-256 установщиков</a>.
 
 [Что нового](docs/changes/1.4.12-ru.md) · [Официальный сайт](https://nuviapro.org/) · [English](https://nuviapro.org/en/)
 
@@ -26,9 +26,9 @@
 
 Когда остаётся меньше 500 МБ, Nuvia обновляет подписку при каждом открытии приложения, даже с выключенным VPN.
 
-### Windows 1.0.12
+### Windows 1.0.13
 
-[Установщик x64 (MSI)](https://github.com/Nuvia-VPN/releases/releases/download/windows-1.0.12/Nuvia-Windows-1.0.12-x64.msi) · [Установщик ARM64 (MSI)](https://github.com/Nuvia-VPN/releases/releases/download/windows-1.0.12/Nuvia-Windows-1.0.12-arm64.msi) · [Описание выпуска и контрольные суммы](https://github.com/Nuvia-VPN/releases/releases/tag/windows-1.0.12)
+[Установщик x64 (MSI)](https://github.com/Nuvia-VPN/releases/releases/download/windows-1.0.13/Nuvia-Windows-1.0.13-x64.msi) · [Установщик ARM64 (MSI)](https://github.com/Nuvia-VPN/releases/releases/download/windows-1.0.13/Nuvia-Windows-1.0.13-arm64.msi) · [Описание выпуска и контрольные суммы](https://github.com/Nuvia-VPN/releases/releases/tag/windows-1.0.13)
 
 ## Возможности
 
