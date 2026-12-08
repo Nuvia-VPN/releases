@@ -12,15 +12,15 @@
 <a href="https://github.com/Nuvia-VPN/releases/releases/download/windows-1.0.14/Nuvia-Windows-1.0.14-x64.msi"><strong>Скачать для Windows x64</strong></a> · <a href="https://github.com/Nuvia-VPN/releases/releases/download/windows-1.0.14/Nuvia-Windows-1.0.14-arm64.msi"><strong>Скачать для Windows ARM64</strong></a>
 <br>Windows 11 · x64 для Intel и AMD, ARM64 для Snapdragon и других процессоров ARM64. <a href="https://github.com/Nuvia-VPN/releases/releases/download/windows-1.0.14/SHA256SUMS">SHA-256 установщиков</a>.
 
-[Что нового](docs/changes/1.4.12-ru.md) · [Официальный сайт](https://nuviapro.org/) · [English](https://nuviapro.org/en/)
+[Что нового](docs/changes/1.4.13-ru.md) · [Официальный сайт](https://nuviapro.org/) · [English](https://nuviapro.org/en/)
 
 </div>
 
 ## Скачать
 
-**Версия Android — 1.4.12.** Для Android 7.0 и новее, 64-разрядных устройств.
+**Версия Android — 1.4.13.** Для Android 7.0 и новее, 64-разрядных устройств.
 
-[Скачать APK](https://github.com/Nuvia-VPN/releases/releases/latest/download/Nuvia.apk) · [Описание обновления](https://github.com/Nuvia-VPN/releases/releases/tag/v1.4.12)
+[Скачать APK](https://github.com/Nuvia-VPN/releases/releases/latest/download/Nuvia.apk) · [Описание обновления](https://github.com/Nuvia-VPN/releases/releases/tag/v1.4.13)
 
 Для обновления установите APK поверх прежней версии приложения — аккаунт и настройки сохранятся. Кнопка «Обновления» в этой сборке открывает Google Play. Для обновления через GitHub скачайте APK со страницы релиза.
 
@@ -42,9 +42,9 @@
 
 ## Что нового
 
-Маршрут каждого соединения определяют правила выбранной VPN-локации. При смене локации приложение применяет её правила. Раздел «Маршрутизация» скрыт. Ранее заданные исключения для отдельных приложений больше не действуют.
+Обновление подписки использует текущую сеть телефона, включая активный сторонний VPN. При сетевом сбое приложение пробует доступный запасной маршрут.
 
-[Все изменения в 1.4.12](docs/changes/1.4.12-ru.md).
+[Все изменения в 1.4.13](docs/changes/1.4.13-ru.md).
 
 ## Поддержка
 
