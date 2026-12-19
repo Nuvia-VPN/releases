@@ -6,21 +6,21 @@
 
 Официальные приложения Nuvia для Android и Windows.
 
-<a href="https://github.com/Nuvia-VPN/releases/releases/latest/download/Nuvia.apk"><img src="https://raw.githubusercontent.com/Nuvia-VPN/.github/31a0609135461b6cc66b7b2af30453d456f62acd/assets/install-android.svg" width="320" alt="Скачать Nuvia для Android"></a>
+<a href="https://github.com/Nuvia-VPN/releases/releases/latest/download/Nuvia.apk"><img src="https://raw.githubusercontent.com/Nuvia-VPN/.github/a9384d4bed4472875f061776f40fb16ed54341e5/assets/install-android.svg" width="320" alt="Скачать Nuvia для Android"></a>
 <a href="https://github.com/Nuvia-VPN/releases/releases/download/windows-1.0.21/Nuvia-Windows-1.0.21-x64.msi"><img src="https://raw.githubusercontent.com/Nuvia-VPN/.github/1675f4ad8c2b2680d3cf68a137f44e931610e1e3/assets/install-windows.svg" width="320" alt="Скачать Nuvia для Windows x64"></a>
 
 <strong>Windows x64</strong> <a href="https://github.com/Nuvia-VPN/releases/releases/download/windows-1.0.21/Nuvia-Windows-1.0.21-x64.exe">EXE</a> / <a href="https://github.com/Nuvia-VPN/releases/releases/download/windows-1.0.21/Nuvia-Windows-1.0.21-x64.msi">MSI</a> &nbsp;·&nbsp; <strong>Windows ARM64</strong> <a href="https://github.com/Nuvia-VPN/releases/releases/download/windows-1.0.21/Nuvia-Windows-1.0.21-arm64.exe">EXE</a> / <a href="https://github.com/Nuvia-VPN/releases/releases/download/windows-1.0.21/Nuvia-Windows-1.0.21-arm64.msi">MSI</a>
 <br>Windows 11 · x64 для Intel и AMD, ARM64 для Snapdragon и других процессоров ARM64. <a href="https://github.com/Nuvia-VPN/releases/releases/download/windows-1.0.21/SHA256SUMS">SHA-256 установщиков</a>.
 
-[Что нового](docs/changes/1.4.16-ru.md) · [Официальный сайт](https://nuviapro.org/) · [English](https://nuviapro.org/en/)
+[Что нового](docs/changes/1.4.17-ru.md) · [Официальный сайт](https://nuviapro.org/) · [English](https://nuviapro.org/en/)
 
 </div>
 
 ## Скачать
 
-**Версия Android — 1.4.16.** Для Android 7.0 и новее, 64-разрядных устройств.
+**Версия Android — 1.4.17.** Для Android 7.0 и новее, 64-разрядных устройств.
 
-[Скачать APK](https://github.com/Nuvia-VPN/releases/releases/latest/download/Nuvia.apk) · [Описание обновления](https://github.com/Nuvia-VPN/releases/releases/tag/v1.4.16)
+[Скачать APK](https://github.com/Nuvia-VPN/releases/releases/latest/download/Nuvia.apk) · [Описание обновления](https://github.com/Nuvia-VPN/releases/releases/tag/v1.4.17)
 
 Для обновления установите APK поверх прежней версии приложения — аккаунт и настройки сохранятся. Кнопка «Проверить обновления» в этой сборке открывает Google Play. Для обновления через GitHub скачайте APK со страницы релиза.
 
@@ -45,9 +45,9 @@
 
 ## Что нового
 
-Исправили вход и регистрацию по электронной почте.
+В профиле теперь виден адрес электронной почты, даже если он ещё не подтверждён. Под таким адресом появится отметка «Не подтверждена».
 
-[Все изменения в 1.4.16](docs/changes/1.4.16-ru.md).
+[Все изменения в 1.4.17](docs/changes/1.4.17-ru.md).
 
 ## Поддержка
 
